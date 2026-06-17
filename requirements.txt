@@ -1,0 +1,7 @@
+streamlit
+langchain-groq
+langchain-core
+langchain-community
+langgraph
+pydantic
+tavily-python
